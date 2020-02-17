@@ -7,7 +7,7 @@ C:\tmp>npm -v
 6.13.4
 
 C:\tmp>mkdir faker
-
+![1](C:\tmp\1.png)
 C:\tmp>cd faker
 
 # Install json-server Library
@@ -65,10 +65,10 @@ C:\tmp\faker>**npm install faker --save**
 `}`
 
 `fs.writeFileSync('database/products.json', JSON.stringify(database));`
-
+![2](C:\tmp\2.png)
 # Execute generate.js to generate fake JSON data
 C:\tmp\faker>**node generate.js**
-
+![3](C:\tmp\3.png)
 # Run the json-server with port number 3004
 C:\tmp\faker>**npx json-server --watch database/products.json --port 3004**
 
